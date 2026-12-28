@@ -111,7 +111,7 @@ def process_directory(input_dir_path, output_dir_path, args):
 
 def process_file(input_file_path, output_file_path, args):
     if output_file_path:
-        with open(output_file_path, 'w', encoding=args.output_encoding) as output_file:
+        with open(output_file_path, 'w', encoding=args.output_encoding, newline='') as output_file:
             __convert(input_file_path, output_file, args)
     else:
         __convert(input_file_path, sys.stdout, args)
